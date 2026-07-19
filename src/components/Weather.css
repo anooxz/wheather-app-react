@@ -1,0 +1,43 @@
+.weather-app {
+  width: 100%;
+}
+
+.hero {
+  display: grid;
+  gap: 1.75rem;
+}
+
+.search-panel {
+  margin-top: 0.25rem;
+}
+
+.weather-card {
+  width: 100%;
+}
+
+.weather-overview {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.weather-location h2 {
+  font-size: 2rem;
+  margin: 0;
+}
+
+.weather-location p,
+.condition {
+  margin: 0;
+  color: #d4e0ff;
+}
+
+.temperature {
+  margin: 0;
+}
+
+.detail-item {
+  min-height: 84px;
+}
